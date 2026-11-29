@@ -1420,3 +1420,48 @@ h1 {
   }
 
 }
+
+html,
+  body {
+    background: var(--black);
+
+    overscroll-behavior-y: none;
+  }
+
+
+  body {
+    min-height: 100dvh;
+  }
+
+
+  .page-shell {
+    min-height: 100dvh;
+
+    overflow: hidden;
+  }
+
+
+  .page-shell::before {
+    position: absolute;
+
+    inset: 0;
+
+    background-position:
+      50% 45%;
+
+    background-size:
+      cover;
+
+    transform: none;
+
+    -webkit-transform: none;
+  }
+
+
+  .background-overlay {
+    position: absolute;
+
+    inset: 0;
+  }
+
+}
