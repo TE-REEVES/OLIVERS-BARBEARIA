@@ -11,15 +11,15 @@
    ========================================================= */
 
 const wifiName =
-  "NOME_DA_REDE";
+  "Oliver’s Barber";
 
 
 const wifiPassword =
-  "SENHA_DO_WIFI";
+  "Barber5622";
 
 
 const pixKey =
-  "CHAVE_PIX";
+  "00020101021126950014BR.GOV.BCB.PIX2573pix-qr.mercadopago.com/instore/ol/v2/AM5E4PE1oVeRnnOFmUrLJ1xFhviEC8zhB5H65204000053039865802BR5918Oliver's Barbearia6009SAO PAULO62080504mpis63047272";
 
 
 /* =========================================================
